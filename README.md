@@ -1,28 +1,25 @@
 # Outils Tampermonkey LTOA
 
-Consulter [la page d'installation des outils LTOA](INSTALLATION-LTOA.md) pour les liens directs et les versions vérifiées.
+Consulter [la page d'installation des outils LTOA](INSTALLATION-LTOA.md) pour les liens directs et les versions disponibles.
 
 [Installer le pack LTOA](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js) pour ouvrir les installations des scripts publics depuis Modulr. KOALAH est public et conserve les adresses de mise à jour d'origine.
 
 <!-- LTOA-INSTALLATION-START -->
-## Liens d'installation et de mise à jour
+Édition du 23 décembre 2026.
 
-Liens publics vérifiés sans connexion GitHub le 4 novembre 2026. Partager le lien « Installer » du script souhaité.
+## Mettre à jour un poste
+
+1. Dans Tampermonkey, ouvrez le tableau de bord puis lancez la recherche de mises à jour des scripts installés. Conservez les installations existantes et leurs réglages.
+2. Enregistrez tout travail en cours dans ModulR puis rechargez vos onglets. Le bouton **Rapport** se trouve à droite dans le bandeau bleu. Son infobulle doit indiquer **5.10.2**.
+3. En cas de version manquante, ouvrez le lien **Installer** du script correspondant. Si Chrome affiche son code, copiez son adresse dans **Tableau de bord → Utilitaires → Importer depuis une URL**. Vérifiez le nom du script et confirmez la mise à jour.
+4. Si deux versions d’un même automatisme sont actives, demandez une vérification avant de changer l’état d’un devis. Une seconde copie peut créer des doublons.
+
+Pour un nouveau poste, [installer le pack LTOA 1.1.7](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js). Dans ModulR, ouvrez le bouton **Pack LTOA** en bas à droite. Choisissez les outils nécessaires. Le bouton d’ouverture groupée ouvre 21 onglets. Chaque validation se fait dans Tampermonkey.
 
 | Fichier | Version | Installation / `@downloadURL` | `@updateURL` |
 |---|---|---|---|
-| `LTOA-Pack-Install.user.js` | 1.1.3 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js) | [Vérifier la version](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js) |
+| `LTOA-Pack-Install.user.js` | 1.1.7 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js) | [Vérifier la version](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js) |
 | `REPAM-Rappel-Adhesion.user.js` | 3.3.1 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/REPAM-Rappel-Adhesion.user.js) | [Vérifier la version](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/REPAM-Rappel-Adhesion.user.js) |
 
-### Si le lien affiche du code au lieu d'ouvrir l'installation
-
-Dans Tampermonkey : **Tableau de bord → Utilitaires → Importer depuis une URL**. Coller le lien « Installer » ci-dessus, lancer l'import puis confirmer l'installation ou la mise à jour. Cette méthode permet l'import même si le navigateur ne reconnaît pas automatiquement un lien `.user.js`.
-
-### Mises à jour automatiques
-
-Les adresses indiquées sont présentes dans l'en-tête des fichiers et restent fixes. Dans les paramètres Tampermonkey, activer les vérifications de mise à jour et choisir une fréquence régulière. Vérifier aussi que la recherche de mises à jour est autorisée pour le script concerné. Une vérification manuelle permet de tester sans attendre la prochaine vérification planifiée.
-
-Une modification du code sur GitHub doit être accompagnée d'une augmentation de `@version` pour être reconnue comme une nouvelle version. Un commit seul ne suffit pas. Si une installation conserve une ancienne adresse, importer une fois le lien actuel dans le script existant. Ne pas supprimer le script pour conserver ses réglages.
-
-Documentation officielle : [import depuis une URL](https://www.tampermonkey.net/faq.php?q=Q106), [version du script](https://www.tampermonkey.net/documentation.php?q=version), [adresses de mise à jour](https://www.tampermonkey.net/documentation.php?q=update_url).
+Consulter les guides Tampermonkey sur l’[import depuis une URL](https://www.tampermonkey.net/faq.php?q=Q106), la [version du script](https://www.tampermonkey.net/documentation.php?q=version) et les [adresses de mise à jour](https://www.tampermonkey.net/documentation.php?q=update_url).
 <!-- LTOA-INSTALLATION-END -->
