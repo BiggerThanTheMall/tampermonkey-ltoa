@@ -9,7 +9,7 @@ Versions du 23 décembre 2026.
 3. En cas de version manquante, ouvrez le lien **Installer** du script correspondant. Si Chrome affiche son code, copiez son adresse dans **Tableau de bord → Utilitaires → Importer depuis une URL**. Vérifiez le nom du script et confirmez la mise à jour.
 4. Si deux versions d’un même automatisme sont actives, demandez une vérification avant de changer l’état d’un devis. Une seconde copie peut créer des doublons.
 
-Pour un nouveau poste, [installer le pack LTOA 1.1.5](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js). Dans ModulR, ouvrez le raccourci en forme de grille dans le bandeau. Choisissez les outils nécessaires ou ouvrez les 22 installations. Chaque validation se fait dans Tampermonkey.
+Pour un nouveau poste, [installer le pack LTOA 1.1.6](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js). Dans ModulR, ouvrez le raccourci en forme de grille dans le bandeau. Choisissez les outils nécessaires ou ouvrez les 21 installations. Chaque validation se fait dans Tampermonkey.
 
 ## Liens individuels
 
@@ -26,15 +26,14 @@ Pour un nouveau poste, [installer le pack LTOA 1.1.5](https://raw.githubusercont
 | Âge dirigeants entreprise | 2.3.1 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/-l-ge-et-la-date-de-naissance-de-TOUS-les-dirigeants/main/Modulr-Age-Dirigeants-Entreprise.user.js) |
 | Création devis en masse | 2.0.4 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/cr-er-plusieurs-devis-simultan-ment/main/modulr-creation-devis-en-masse-iframes.user.js) |
 | Export client vers AXA | 4.11.0 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/Exporte-automatiquement-un-client-de-Modulr-vers-OGGO-Data-ou-AXA-Particulier-Entreprise-/main/Modulr-Export-Client-OGGO-AXA.user.js) |
-| OGGO Projet chaud sur le site OGGO | 1.5.1 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/OGGO-DATA-Projet-Chaud/main/OGGO-Projet-Chaud-Auto.user.js) |
 | OCR documents vers ModulR | 10.2.5 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/Auto-remplissage-CRM-Modulr---OCR-CNI-Permis-Passeport-KBIS-via-Gemini/main/Modulr-Remplissage-Auto-OCR-V9.user.js) |
 | Correcteur email Gemini | 3.4.4 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/modulr-gemini-email-corrector/main/Modulr_-_Correcteur_Email_Gemini.user.js) |
 | Dictée email | 3.2.0 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/ecriture_mail_reconnaissance_vocale/main/micro_mail_vocal.user.js) |
 | Assistant vocal notes et tâches | 9.9.1 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/ajout_notes_et_taches_par_prise__2_note_vocale/main/ajout_note_et_tache_vocale.user.js) |
 | Liaison DER mail | 8.5 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/ajouter-der-mail/main/bouton-DER-mail.user.js) |
 | Import Aircall | 1.2.4 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/modulr-aircall-import/main/modulr-aircall-import.user.js) |
-| Déclaration AGIS | 1.1.8 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/declaration-agis/main/declaration-agis-automatique.user.js) |
-| Déclaration CIEL | 1.0.20 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/declaration-ciel/main/declaration-ciel-automatique.user.js) |
+| Déclaration AGIS | 1.1.6 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/declaration-agis/main/declaration-agis-automatique.user.js) |
+| Déclaration CIEL | 1.0.18 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/declaration-ciel/main/declaration-ciel-automatique.user.js) |
 | REPAM rappel adhésion | 3.3.1 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/REPAM-Rappel-Adhesion.user.js) |
 | Export ModulR vers KOALAH | 0.4.14 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/export_modulr_koalah/main/export_modulr_koalah.user.js) |
 
@@ -43,7 +42,8 @@ Pour un nouveau poste, [installer le pack LTOA 1.1.5](https://raw.githubusercont
 - **Rapport** distingue le stock actuel et les opérations à la date choisie. Une tâche attribuée peut avoir été clôturée par quelqu’un d’autre. Si une source est incomplète, vérifiez l’alerte et les écarts avant de partager le rapport. Le fichier exporté contient des informations de dossiers. Gardez-le dans les espaces autorisés.
 - **Tâche sur devis** demande une confirmation du dossier, du destinataire et de l’heure. En cas de réponse ambiguë, vérifiez les tâches du devis avant de réessayer.
 - **Préparer une copie** conserve le titre et la note pendant trois minutes sur la même fiche dans le même onglet. Ouvrez la nouvelle tâche et choisissez de reprendre la copie. Vérifiez la date et le destinataire avant de terminer l’ancienne tâche.
-- **AXA** est accessible dans Coordonnées, à droite d’Archiver le client. Le script historique conserve le nom OGGO et AXA pour la mise à jour. L’outil Projet chaud est distinct et intervient uniquement sur le site OGGO.
+- **AXA** est accessible dans Coordonnées, à droite d’Archiver le client. Le script historique conserve le nom OGGO et AXA pour la mise à jour. Projet chaud est retiré du pack. Si le script autonome existe déjà sur votre poste, vous pouvez le désactiver dans Tampermonkey.
+- **AGIS et CIEL** conservent leurs versions précédentes. Contrôlez les données de vos déclarations avant toute transmission.
 - **KOALAH** conserve ses adresses de mise à jour habituelles. Pour l’ancienne version 0.4.10, ouvrez une fois le lien individuel du tableau.
 - **Dictée et OCR** nécessitent une vérification des données avant enregistrement. Accordez l’accès au microphone uniquement lors de l’utilisation de la dictée.
 

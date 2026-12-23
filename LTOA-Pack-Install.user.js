@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LTOA - Pack Outils Tampermonkey
 // @namespace    https://github.com/BiggerThanTheMall/tampermonkey-ltoa
-// @version      1.1.5
+// @version      1.1.6
 // @description  Point d'entrée unique pour installer ou remettre à jour les outils LTOA.
 // @author       LTOA Assurances
 // @match        https://courtage.modulr.fr/*
@@ -26,15 +26,14 @@
         ['Âge dirigeants entreprise · v2.3.1', 'https://raw.githubusercontent.com/BiggerThanTheMall/-l-ge-et-la-date-de-naissance-de-TOUS-les-dirigeants/main/Modulr-Age-Dirigeants-Entreprise.user.js'],
         ['Création devis en masse · v2.0.4', 'https://raw.githubusercontent.com/BiggerThanTheMall/cr-er-plusieurs-devis-simultan-ment/main/modulr-creation-devis-en-masse-iframes.user.js'],
         ['Export client vers AXA · v4.11.0', 'https://raw.githubusercontent.com/BiggerThanTheMall/Exporte-automatiquement-un-client-de-Modulr-vers-OGGO-Data-ou-AXA-Particulier-Entreprise-/main/Modulr-Export-Client-OGGO-AXA.user.js'],
-        ['OGGO Projet chaud sur le site OGGO · v1.5.1', 'https://raw.githubusercontent.com/BiggerThanTheMall/OGGO-DATA-Projet-Chaud/main/OGGO-Projet-Chaud-Auto.user.js'],
         ['OCR documents vers ModulR · v10.2.5', 'https://raw.githubusercontent.com/BiggerThanTheMall/Auto-remplissage-CRM-Modulr---OCR-CNI-Permis-Passeport-KBIS-via-Gemini/main/Modulr-Remplissage-Auto-OCR-V9.user.js'],
         ['Correcteur email Gemini · v3.4.4', 'https://raw.githubusercontent.com/BiggerThanTheMall/modulr-gemini-email-corrector/main/Modulr_-_Correcteur_Email_Gemini.user.js'],
         ['Dictée email · v3.2.0', 'https://raw.githubusercontent.com/BiggerThanTheMall/ecriture_mail_reconnaissance_vocale/main/micro_mail_vocal.user.js'],
         ['Assistant vocal notes et tâches · v9.9.1', 'https://raw.githubusercontent.com/BiggerThanTheMall/ajout_notes_et_taches_par_prise__2_note_vocale/main/ajout_note_et_tache_vocale.user.js'],
         ['Liaison DER mail · v8.5', 'https://raw.githubusercontent.com/BiggerThanTheMall/ajouter-der-mail/main/bouton-DER-mail.user.js'],
         ['Import Aircall · v1.2.4', 'https://raw.githubusercontent.com/BiggerThanTheMall/modulr-aircall-import/main/modulr-aircall-import.user.js'],
-        ['Déclaration AGIS · v1.1.8', 'https://raw.githubusercontent.com/BiggerThanTheMall/declaration-agis/main/declaration-agis-automatique.user.js'],
-        ['Déclaration CIEL · v1.0.20', 'https://raw.githubusercontent.com/BiggerThanTheMall/declaration-ciel/main/declaration-ciel-automatique.user.js'],
+        ['Déclaration AGIS · v1.1.6', 'https://raw.githubusercontent.com/BiggerThanTheMall/declaration-agis/main/declaration-agis-automatique.user.js'],
+        ['Déclaration CIEL · v1.0.18', 'https://raw.githubusercontent.com/BiggerThanTheMall/declaration-ciel/main/declaration-ciel-automatique.user.js'],
         ['REPAM rappel adhésion · v3.3.1', 'https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/REPAM-Rappel-Adhesion.user.js'],
         ['Export ModulR vers KOALAH · v0.4.14', 'https://raw.githubusercontent.com/BiggerThanTheMall/export_modulr_koalah/main/export_modulr_koalah.user.js']
     ];
@@ -115,7 +114,7 @@
 
     const launcher=document.createElement('button');
     launcher.id='ltoa-pack-launcher';launcher.type='button';launcher.onclick=showPack;
-    launcher.title='Pack LTOA · 1.1.5';
+    launcher.title='Pack LTOA · 1.1.6';
     launcher.setAttribute('aria-label','Installer ou mettre à jour les outils LTOA');
     const bar=document.querySelector('#main-header-nav.app_header_shortcuts');
     if(bar){

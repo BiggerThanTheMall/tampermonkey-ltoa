@@ -14,11 +14,11 @@ Consulter [la page d'installation des outils LTOA](INSTALLATION-LTOA.md) pour le
 3. En cas de version manquante, ouvrez le lien **Installer** du script correspondant. Si Chrome affiche son code, copiez son adresse dans **Tableau de bord → Utilitaires → Importer depuis une URL**. Vérifiez le nom du script et confirmez la mise à jour.
 4. Si deux versions d’un même automatisme sont actives, demandez une vérification avant de changer l’état d’un devis. Une seconde copie peut créer des doublons.
 
-Pour un nouveau poste, [installer le pack LTOA 1.1.5](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js). Dans ModulR, ouvrez le raccourci en forme de grille dans le bandeau. Choisissez les outils nécessaires ou ouvrez les 22 installations. Chaque validation se fait dans Tampermonkey.
+Pour un nouveau poste, [installer le pack LTOA 1.1.6](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js). Dans ModulR, ouvrez le raccourci en forme de grille dans le bandeau. Choisissez les outils nécessaires ou ouvrez les 21 installations. Chaque validation se fait dans Tampermonkey.
 
 | Fichier | Version | Installation / `@downloadURL` | `@updateURL` |
 |---|---|---|---|
-| `LTOA-Pack-Install.user.js` | 1.1.5 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js) | [Vérifier la version](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js) |
+| `LTOA-Pack-Install.user.js` | 1.1.6 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js) | [Vérifier la version](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/LTOA-Pack-Install.user.js) |
 | `REPAM-Rappel-Adhesion.user.js` | 3.3.1 | [Installer](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/REPAM-Rappel-Adhesion.user.js) | [Vérifier la version](https://raw.githubusercontent.com/BiggerThanTheMall/tampermonkey-ltoa/main/REPAM-Rappel-Adhesion.user.js) |
 
 Consulter les guides Tampermonkey sur l’[import depuis une URL](https://www.tampermonkey.net/faq.php?q=Q106), la [version du script](https://www.tampermonkey.net/documentation.php?q=version) et les [adresses de mise à jour](https://www.tampermonkey.net/documentation.php?q=update_url).
